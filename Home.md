@@ -10,10 +10,23 @@ Welcome to our collaborative effort to design, develop, evaluate, and present an
 
 # Analysis
 
+## Major Requirements and Use Cases
+## Target students
+
 # Design
+
+## Design Patterns Used
+## Conformance to SOLID
+## Class Diagram
 
 # Implementation
 
+## How to Run
+## Setup Requirements
+
 # Testing and Evaluation
+
+## Test Cases and Suites
+## Demo Video Link
 
 
