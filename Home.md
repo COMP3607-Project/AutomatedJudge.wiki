@@ -8,12 +8,12 @@ Welcome to our collaborative effort to design, develop, evaluate, and present an
 ## Meet Our Team
 `insert members here`
 
-## Analysis
+# Analysis
 
-## Design
+# Design
 
-## Implementation
+# Implementation
 
-## Testing and Evaluation
+# Testing and Evaluation
 
 
