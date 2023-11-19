@@ -26,7 +26,10 @@ This application will accept a PDF document containing a list of student IDs and
 ## Design
 
 ### Design Patterns Used
+**Mediator Design Pattern for PDF Report Generation**
+The Mediator design pattern was used in the generation of the PDF document. The Document object acts as the Mediator, managing the interaction between different PdfPTable objects. Each PdfPTable represents a table in the PDF and contains data from student feedback. Instead of these tables interacting directly with each other, they interact with the Document object, which handles the coordination and arrangement of these tables in the final PDF document. This design promotes loose coupling and makes the system easier to understand, maintain, and extend.
 ### Conformance to SOLID
+**PDF Report Generation **
 ### Class Diagram
 
 ## Implementation
