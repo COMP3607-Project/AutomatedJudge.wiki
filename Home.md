@@ -13,7 +13,7 @@ This application will accept a PDF document containing a list of student IDs and
 * Zion Holder - 816033712
 * Jason Balroop - 816033413
 * Khadisha Clarke - 816032790
-* Vanessa Aubin - 81603159
+* Vanessa Aubin - 816031597
 * Ishmael Jupiter - 816031011
 
 
@@ -29,6 +29,11 @@ This application will accept a PDF document containing a list of student IDs and
 **Mediator Design Pattern for PDF Report Generation**
 
 The Mediator design pattern was used in the generation of the PDF document. The Document object acts as the Mediator, managing the interaction between different PdfPTable objects. Each PdfPTable represents a table in the PDF and contains data from student feedback. Instead of these tables interacting directly with each other, they interact with the Document object, which handles the coordination and arrangement of these tables in the final PDF document. This design promotes loose coupling and makes the system easier to understand, maintain, and extend.
+
+**Iterator Design Pattern for Traversing Folder Contents
+
+The Iterator design pattern was used for handling the input files. To begin using the platform, the system must accept a zipped folder. This folder contains several individual zipped folders representing the assignment submissions of the students in the Object-Oriented Programming I class. This design pattern is used for iterating through each student's submmision, it allows for each folder to be retrieved without exposing the underlying implementations involved. This also allows for 2 of the 5 SOLID principles to be maintained, namely the Single Responsibility Principle and the Open/Closed Principle. 
+
 ### Conformance to SOLID
 
 **PDF Report Generation**
