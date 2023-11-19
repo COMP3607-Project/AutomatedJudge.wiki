@@ -48,6 +48,7 @@ Dependency Inversion Principle (DIP): The addTables method depends on the abstra
 ## Implementation
 
 ### How to Run
+To run this autograder system, staff members, such as the course lecturer or assignment marker, will submit one zipped folder containing several individual zipped folders. These internal zipped files represent each student's submssion and holds their respective java program files. The system then iterates through each submission. When it does this, the student's java files are evaluated to determine the correctness of the program code based on the assignment's specification. After all the files that a student submitted are evaluated, a PDF formatted report is generated to document the test cases that the program successfully passed and those that failed. This report provides relevant and constructive feedback as well as an overall score for the assignment.  
 ### Setup Requirements
 
 ## Testing and Evaluation
