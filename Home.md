@@ -21,6 +21,7 @@ This application will accept a PDF document containing a list of student IDs and
 
 ### Major Requirements and Use Cases
 ### Target students
+The target students of this system, are those that are registered for the course Object-Oriented Programming I. 
 
 
 ## Design
@@ -43,6 +44,12 @@ Single Responsibility Principle (SRP): The addTables method has a single respons
 Open/Closed Principle (OCP): The addTables method is open for extension but closed for modification. More functionality can be added to the method without modifying its existing code. For example, more fields can be added to the Feedback class, and the addTables method will still work without any changes.
 
 Dependency Inversion Principle (DIP): The addTables method depends on the abstraction (Feedback) rather than the details of how feedback is stored and retrieved.
+
+**Input Data Handling**
+Single Responsibility Principle (SRP): The Iterator pattern helps to separate the concerns of iteration and the data structure used to store the student submissions. Managing the traveral of elements within a collection adheres to this principle. It encapsulates the logic for iterating over the collection into a single iterator object, this being FolderIterator. Having a seperate class, UnzipUtility, tasked with unzipping the submitted zipped folder also supports this principle.
+
+Open/Closed Principle (OCP): The Iterator pattern also follows the OCP by allowing the addition of new iterators without modifying the underlying collection or the iteration logic. For this sytem one iterator was used, FolderIterator but defferent iterators can be added without changing the existing code that uses the iterators. 
+
 ### Class Diagram
 
 ## Implementation
