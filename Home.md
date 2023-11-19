@@ -27,9 +27,17 @@ This application will accept a PDF document containing a list of student IDs and
 
 ### Design Patterns Used
 **Mediator Design Pattern for PDF Report Generation**
+
 The Mediator design pattern was used in the generation of the PDF document. The Document object acts as the Mediator, managing the interaction between different PdfPTable objects. Each PdfPTable represents a table in the PDF and contains data from student feedback. Instead of these tables interacting directly with each other, they interact with the Document object, which handles the coordination and arrangement of these tables in the final PDF document. This design promotes loose coupling and makes the system easier to understand, maintain, and extend.
 ### Conformance to SOLID
-**PDF Report Generation **
+
+**PDF Report Generation**
+
+Single Responsibility Principle (SRP): The addTables method has a single responsibility - to add tables to the document. It does not concern itself with other tasks such as creating the document or saving it.
+
+Open/Closed Principle (OCP): The addTables method is open for extension but closed for modification. More functionality can be added to the method without modifying its existing code. For example, more fields can be added to the Feedback class, and the addTables method will still work without any changes.
+
+Dependency Inversion Principle (DIP): The addTables method depends on the abstraction (Feedback) rather than the details of how feedback is stored and retrieved.
 ### Class Diagram
 
 ## Implementation
