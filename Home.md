@@ -39,7 +39,7 @@ The Iterator design pattern was used for handling the input files. To begin usin
 
 _**Template Method Design Pattern for AutoTesting**_
 
-The Template Method design pattern was used in the testing of student submissions. The TestTemplate class acts as a template for the subsequent concrete test classes, i.e. PassengerTest, LuggageSlipTest, LuggageManifestTest and FlightTest. The TestTemplate class contains concrete methods that is utilized by all test classes. The template method, runTests() makes a call to the ClassTestSuite class which represents a Test Suite for all class tests, thereby allowing them all to run sequentially. This design pattern allows us to potential duplicate code, long method and large class code smells.
+The Template Method design pattern was used in the testing of student submissions. The TestTemplate class acts as a template for the subsequent concrete test classes, i.e. PassengerTest, LuggageSlipTest, LuggageManifestTest, LuggageManagementSystemTest and FlightTest. The TestTemplate class contains concrete methods that is utilized by all test classes. The template method, runTests() makes a call to the ClassTestSuite class which represents a Test Suite for all class tests, thereby allowing them all to run sequentially. This design pattern allows us to potential duplicate code, long method and large class code smells.
 
 
 
@@ -124,6 +124,9 @@ _**Test Cases**_
    * testPrintLuggageManifest()
    * testToString()
    * testGetAllowedLuggage()
+
+*  **LuggageManagementSystemTest**
+   * testSystemRun()
 
 ### Demo Video Link
 
