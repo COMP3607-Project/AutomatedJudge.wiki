@@ -74,6 +74,7 @@ To run this autograder system, staff members, such as the course lecturer or ass
 
 ### Setup Requirements
 * Student submissions must adhere to package configurations i.e. containing the `package comp3607project` import statement. 
+* The zipped folder containing the submissions of all students must not contain an unzipped inner folder. Each individual submission must be easily retrieved upon unzipping this folder.
 
 
 ## Testing and Evaluation
