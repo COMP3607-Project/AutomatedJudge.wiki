@@ -5,7 +5,7 @@
 ### Project Overview
 Welcome to our collaborative effort to design, develop, evaluate, and present an automated judge system for evaluating assignments submitted in Object Oriented Programming 1. The primary objective of our project is to streamline the assessment process for student assignments through the development of a Java-based software application. 
 
-This application will accept a PDF document containing a list of student IDs and a zipped file, following the naming convention "AssignmentX_Java_Programs.zip," where 'X' represents the assignment number. Within this zipped file, student submissions will adhere to the naming format: "StudentID_Name_AX.zip" and each of these subsequent zipped files will contain .java files from the student’s assignment named after the respective class.
+This application will accept a zipped file, following the naming convention "AssignmentX_Java_Programs.zip," where 'X' represents the assignment number. Within this zipped file, student submissions will adhere to the naming format: "StudentID_Name_AX.zip" and each of these subsequent zipped files will contain .java files from the student’s assignment named after the respective class.
 
 
 ### Meet Our Team
@@ -20,6 +20,8 @@ This application will accept a PDF document containing a list of student IDs and
 ## Analysis
 
 ### Major Requirements and Use Cases
+
+
 ### Target students
 The target students of this system, are those that are registered for the course Object-Oriented Programming I. 
 
@@ -68,11 +70,60 @@ Open/Closed Principle (OCP): The Template Method design pattern adheres to the O
 
 ### How to Run
 To run this autograder system, staff members, such as the course lecturer or assignment marker, will submit one zipped folder containing several individual zipped folders. These internal zipped files represent each student's submssion and holds their respective java program files. The system then iterates through each submission. When it does this, the student's java files are evaluated to determine the correctness of the program code based on the assignment's specification. After all the files that a student submitted are evaluated, a PDF formatted report is generated to document the test cases that the program successfully passed and those that failed. This report provides relevant and constructive feedback as well as an overall score for the assignment.  
+
 ### Setup Requirements
+* Student submissions must adhere to package configurations i.e. containing the `package comp3607project` import statement. 
+
 
 ## Testing and Evaluation
 
 ### Test Cases and Suites
+_**Test Suite**_ 
+* ClassTestSuite
+
+_**Test Cases**_ 
+* **PassengerTest**
+   * testPassportNumberField()
+   * testFlightNoField()
+   * testfirstNameField()
+   * testlastNameField()
+   * testNumLuggageField()
+   * testCabinClassField()
+   * testConstructor()
+   * assignRandomCabinClassTest()
+   * testToString()
+
+
+* **LuggageSlipTest**
+   * testPassengerField()
+   * luggageSlipIDCounterField()
+   * luggageSlipIDField()
+   * labelField()
+   * testConstructor()
+   * testOverloadedConstrctor()
+
+
+* **LuggageManifestTest**
+   * testSlips()
+   * testCreateLuggageManifest()
+   * testAddLuggage()
+   * testGetExcessLuggageCost()
+   * testToString()
+   * testGetExcessLuggageCostByPassenger()
+
+
+* **FlightTest**
+   * testFlightNo()
+   * testDestination()
+   * testOrigin()
+   * testFlightDate()
+   * testManifest()
+   * testConstructor()
+   * testCheckInLuggage()
+   * testPrintLuggageManifest()
+   * testToString()
+   * testGetAllowedLuggage()
+
 ### Demo Video Link
 
 
