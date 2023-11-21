@@ -31,7 +31,7 @@ The target students of this system, are those that are registered for the course
 ### Design Patterns Used
 _**Mediator Design Pattern for PDF Report Generation**_
 
-The Mediator design pattern was used in the generation of the PDF document. The Document object acts as the Mediator, managing the interaction between different PdfPTable objects. Each PdfPTable represents a table in the PDF and contains data from student feedback. Instead of these tables interacting directly with each other, they interact with the Document object, which handles the coordination and arrangement of these tables in the final PDF document. This design promotes loose coupling and makes the system easier to understand, maintain, and extend.
+The Mediator design pattern was used in the generation of the PDF document. The Feedback Class acts as the Mediator, managing the interaction between the all the different classes. Each Feedback object represents a response to a test ran when grading a student's assignment. Instead of these classes interacting directly with each other, they interact through the Feedback class, which handles the coordination and arrangement of the data in the final PDF document. This design promotes loose coupling and makes the system easier to understand, maintain, and extend.
 
 _**Iterator Design Pattern for Traversing Folder Contents**_
 
