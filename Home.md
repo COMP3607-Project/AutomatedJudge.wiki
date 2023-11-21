@@ -85,6 +85,7 @@ _**Test Suite**_
 
 _**Test Cases**_ 
 * [**PassengerTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/PassengerTest-Documentation)
+   * init()
    * testPassportNumberField()
    * testFlightNoField()
    * testfirstNameField()
@@ -94,18 +95,26 @@ _**Test Cases**_
    * testConstructor()
    * assignRandomCabinClassTest()
    * testToString()
+   * checkRandom(String fieldName)
+   * checkSet(Object expectedValue)
 
 
 * [**LuggageSlipTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/LuggageSlipTest-Documentation)
+   * LuggageSlipTest()
+   * init()
    * testPassengerField()
    * luggageSlipIDCounterField()
    * luggageSlipIDField()
    * labelField()
    * testConstructor()
    * testOverloadedConstrctor()
+   * hasOwnerTest()
+   * testToString()
+   * checkSet(Object expectedValue, Object thisClass)
 
 
 * [**LuggageManifestTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/LuggageManifestTest-Documentation)
+   * init()
    * testSlips()
    * testCreateLuggageManifest()
    * testAddLuggage()
@@ -115,6 +124,7 @@ _**Test Cases**_
 
 
 * [**FlightTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/FlightTest-Documentation)
+   * init()
    * testFlightNo()
    * testDestination()
    * testOrigin()
@@ -127,7 +137,9 @@ _**Test Cases**_
    * testGetAllowedLuggage()
 
 * [**LuggageManagementSystemTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/LuggageManagementSystemTest-Documentation)
+   * init()
    * testSystemRun()
+   * testToString()
 
 * [**FeedbackReportTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/FeedbackReportTest-Documentation)
    * testGenerateDocument()
