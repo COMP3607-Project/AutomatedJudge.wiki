@@ -36,8 +36,7 @@ The LuggageSlipTest class is a test class for the Passenger class, using the JUn
    * `testToString()`
 
 
-These methods are used to test method & attribute naming conventions and types, behaviour and functionality of 
-methods, expected abstractions and inheritance hierarchies of the student's submitted LuggageSlip.java file.
+These methods are used to test method & attribute naming conventions and types, behaviour and functionality of methods, expected abstractions and inheritance hierarchies of the student's submitted LuggageSlip.java file.
 
 
 ## Method-Level 
@@ -56,7 +55,7 @@ LuggageSlip class. The `String className` attribute is initialized to "LuggageSl
 * `@Test public void testPassengerField()`: This method is used to test the use of proper naming convention and type (Passenger) of the `owner` field in the student LuggageSlip class.  
 No change is made to the Automated Judge System or the student submission file. There is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
    * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
-   * `Class<?> testClass` is used to set the class type to Passenger to indicate the Passenger class is being tested.
+   * `Class<?> testClass` is used to set the class type to LuggageSlip to indicate the LuggageSlip class is being tested.
 
   A `Feedback` object is created reflecting the appropriate feedback response and mark to be displayed from the test result.
 
@@ -65,7 +64,7 @@ No change is made to the Automated Judge System or the student submission file. 
 * `@Test public void luggageSlipIDCounterField()`: This method is used to test the use of proper naming convention and type (int) of the `luggageSlipIDCounter` field in the student LuggageSlip class.  
 No change is made to the Automated Judge System or the student submission file. There is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
    * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
-   * `Class<?> testClass` is used to set the class type to Passenger to indicate the Passenger class is being tested.
+   * `Class<?> testClass` is used to set the class type to LuggageSlip to indicate the LuggageSlip class is being tested.
 
   A `Feedback` object is created reflecting the appropriate feedback response and mark to be displayed from the test result.
 
@@ -74,7 +73,7 @@ No change is made to the Automated Judge System or the student submission file. 
 * `@Test public void luggageSlipIDField()`: This method is used to test the use of proper naming convention and type (String) of the `luggageSlipID` field in the student LuggageSlip class.  
 No change is made to the Automated Judge System or the student submission file. There is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
    * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
-   * `Class<?> testClass` is used to set the class type to Passenger to indicate the Passenger class is being tested.
+   * `Class<?> testClass` is used to set the class type to LuggageSlip to indicate the LuggageSlip class is being tested.
 
   A `Feedback` object is created reflecting the appropriate feedback response and mark to be displayed from the test result.
 
@@ -83,7 +82,7 @@ No change is made to the Automated Judge System or the student submission file. 
 * `@Test public void labelField()`: This method is used to test the use of proper naming convention and type (String) of the `label` field in the student LuggageSlip class.  
 No change is made to the Automated Judge System or the student submission file. There is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
    * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
-   * `Class<?> testClass` is used to set the class type to Passenger to indicate the Passenger class is being tested.
+   * `Class<?> testClass` is used to set the class type to LuggageSlip to indicate the LuggageSlip class is being tested.
 
   A `Feedback` object is created reflecting the appropriate feedback response and mark to be displayed from the test result.
 
@@ -102,7 +101,7 @@ No change is made to the Automated Judge System or the student submission file. 
 * `private Flight flight`:
 
 
-* `private LuggageSlip luggaeSlip`: 
+* `private LuggageSlip luggageSlip`: 
 
 
 * `private LuggageSlip luggageSlip1`: 
