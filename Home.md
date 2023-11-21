@@ -129,6 +129,16 @@ _**Test Cases**_
 * [**LuggageManagementSystemTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/LuggageManagementSystemTest-Documentation)
    * testSystemRun()
 
+* [**FeedbackReportTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/FeedbackReportTest-Documentation)
+   * testGenerateDocument()
+
+* [**ReportContentTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/ReportContentTest-Documentation)
+   * testAddFeedback()
+   * testAddTableHeaders()
+   * testAddTables()
+
+* [**ReportHeaderTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/ReportHeaderTest-Documentation)
+   * testAddHeader()
 
 [Detailed Documentation Breakdown](https://github.com/COMP3607-Project/AutomatedJudge/wiki/Documentation-Breakdown)
 
