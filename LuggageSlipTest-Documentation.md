@@ -90,10 +90,10 @@ No change is made to the Automated Judge System or the student submission file. 
 ***
 
 * `@Test public void testConstructor()`:
-* `@Test public void assignRandomCabinCLassTest()`:
-* `@Test public void testToString()`: 
-* `private void checkRandom(String fieldName)`:
-* `private void checkSet(Object expectedValue)`: 
+* `@Test public void testOverloadedConstructor()`:
+* `@Test public void hasOwner()`: 
+* `@Test public void testToString()`:
+* `private void checkSet(Object expectedValue, Object thisClass)`: 
 
 ## Field-Level
 
