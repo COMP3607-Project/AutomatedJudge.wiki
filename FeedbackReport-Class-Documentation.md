@@ -12,9 +12,7 @@ This constructor creates a new FeedbackReport instance, initializing the documen
 ## Method-Level 
 **Methods**
 
-`public void generateDocument()`
-
-Initiates the generation of a PDF document by creating an instance of the Document class and coordinating the addition of headers and content. The resulting document is saved with a filename derived from the original feedback file.
+* `public void generateDocument()`: Initiates the generation of a PDF document by creating an instance of the Document class and coordinating the addition of headers and content. The resulting document is saved with a filename derived from the original feedback file.
 
 
 ## Field-Level
