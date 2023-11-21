@@ -38,8 +38,7 @@ The PassengerTest class is a test class for the Passenger class, using the JUnit
    * `testToString()`
 
 
-These methods are used to test method & attribute naming conventions and types, behaviour and functionality of 
-methods, expected abstractions and inheritance hierarchies of the student's submitted Passenger.java file.
+These methods are used to test method & attribute naming conventions and types, behaviour and functionality of methods, expected abstractions and inheritance hierarchies of the student's submitted Passenger.java file.
 
 
 ## Method-Level 
