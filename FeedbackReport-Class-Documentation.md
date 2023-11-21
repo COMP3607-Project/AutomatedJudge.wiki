@@ -1,13 +1,9 @@
 ## **Overview**
- The FeedbackReport class is responsible for generating a PDF report based on the feedback data collected for students. This documentation outlines the key functionalities and methods within the class.
+ The FeedbackReport class is responsible for generating a PDF report based on the feedback data collected for students. The report includes a header and content, which are added to the document by the ReportHeader and ReportContent classes respectively. This documentation outlines the key functionalities and methods within the class. It utilizes the iText library for PDF generation.
 
-## Introduction
-The FeedbackReport class encapsulates the functionality required for generating PDF reports by combining essential components, such as the document structure, headers, and content. It utilizes the iText library for PDF generation.
-
-## Constructor  
-**Constructor Signature:** `public FeedbackReport(ReportContent content)`
-
-This constructor creates a new FeedbackReport instance, initializing the document, headers, and content components. The ReportContent object passed as a parameter should contain the necessary feedback data.
+## Class-Level
+**Constructor**
+* `public FeedbackReport(ReportContent content)`: This constructor creates a new FeedbackReport instance, initializing the document, headers, and content components. The ReportContent object passed as a parameter should contain the necessary feedback data.
 
 ## Method-Level 
 **Methods**
