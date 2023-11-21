@@ -45,7 +45,7 @@ These methods are used to test method & attribute naming conventions and types, 
 * `@Test public void testSlips()`: This method is used to test the use of proper naming convention and type (ArrayList<LuggageSlip>) of the `slips` field in the student LuggageManifest class.  
 No change is made to the Automated Judge System or the student submission file. There is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
    * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
-   * `Class<?> testClass` is used to set the class type to Passenger to indicate the LuggageManifest class is being tested.
+   * `Class<?> testClass` is used to set the class type to LuggageManifest to indicate the LuggageManifest class is being tested.
 
   A `Feedback` object is created reflecting the appropriate feedback response and mark to be displayed from the test result.
 
