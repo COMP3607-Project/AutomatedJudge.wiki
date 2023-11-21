@@ -1,5 +1,5 @@
 ## **Overview**
-The FeedbackReportTest class is a test class for the FeedbackReport class, using the JUnit and Mockito frameworks for testing.
+The FeedbackReportTest class is a test class for the FeedbackReport class. This class uses the Mockito framework to create mock objects and spy on the FeedbackReport object, allowing it to verify that methods were called as expected. It also uses the JUnit framework to structure the tests and provide annotations like @Before and @Test.
 
 ## Method-Level 
 **Methods**
