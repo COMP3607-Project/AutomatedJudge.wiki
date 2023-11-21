@@ -19,8 +19,8 @@ The Feedback class encapsulates the details of individual feedback entries, prov
 ## Field-Level
 
 **Fields**
-* `className`: The name of the class associated with the feedback.
-* `test`: The name of the test or assessment.
-* `mark`: The numerical mark received for the test.
-* `response`: The written response or feedback provided.
-* `fileName`: A static field representing the file name associated with the feedback data.
+* `private String className`: The name of the class associated with the feedback.
+* `private String test`: The name of the test or assessment.
+* `private int mark`: The numerical mark received for the test.
+* `private String response`: The written response or feedback provided.
+* `private static String fileName`: A static field representing the file name associated with the feedback data.
