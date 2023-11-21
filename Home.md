@@ -130,7 +130,7 @@ _**Test Cases**_
    * testSystemRun()
 
 
-[Detailed Test Documentation Breakdown](https://github.com/COMP3607-Project/AutomatedJudge/wiki/Documentation-Breakdown)
+[Detailed Documentation Breakdown](https://github.com/COMP3607-Project/AutomatedJudge/wiki/Documentation-Breakdown)
 
 ### Demo Video Link
 
