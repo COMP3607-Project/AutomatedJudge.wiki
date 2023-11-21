@@ -81,7 +81,7 @@ To run this autograder system, staff members, such as the course lecturer or ass
 
 ### Test Cases and Suites
 _**Test Suite**_ 
-* ClassTestSuite
+* [ClassTestSuite](https://github.com/COMP3607-Project/AutomatedJudge/wiki/ClassTestSuite-Documentation)
 
 _**Test Cases**_ 
 * [**PassengerTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/PassengerTest-Documentation)
