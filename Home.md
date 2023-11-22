@@ -20,7 +20,27 @@ This application will accept a zipped file, following the naming convention "Ass
 ## Analysis
 
 ### Major Requirements and Use Cases
+# Use Cases
 
+Use Case: Submit Assignments
+Actor: Teacher
+Description: 
+
+Use Case: Validate Files
+Actor: System
+Description: 
+
+Use Case: Iterate Through Files
+Actor: System
+Description: 
+
+Use Case:
+Actor: 
+Description: 
+
+Use Case:
+Actor: 
+Description: 
 
 ### Target students
 The target students of this system, are those that are registered for the course Object-Oriented Programming I. 
