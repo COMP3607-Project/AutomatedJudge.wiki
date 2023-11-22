@@ -88,7 +88,7 @@ flight1 = new Flight("POS123", "JFK", "POS", LocalDateTime.of(2023, 1, 23, 10, 0
 
 ***
 
-* `@Test public void testConstructor()`: Asserts that the flight object attributes are initialized correctly with the provided parameters and a new LuggageManifest object, `manifest` is created.
+* `@Test public void testConstructor()`: Asserts that the flight object attributes are initialized correctly with the provided parameters, i.e. `String flightNo`, `String destination`, `String origin`, `LocalDateTime flightDate`, and a new LuggageManifest object, `manifest` is created.
 
 ***
 
