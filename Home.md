@@ -20,7 +20,11 @@ This application will accept a zipped file, following the naming convention "Ass
 ## Analysis
 
 ### Major Requirements and Use Cases
-# Use Cases
+**Use Cases**
+
+* Use Case: Submit Assignments
+* Actor: Teacher
+* Description:
 
 Use Case: Submit Assignments
 Actor: Teacher
