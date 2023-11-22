@@ -23,16 +23,16 @@ This application will accept a zipped file, following the naming convention "Ass
 **Use Cases**
 
 * Use Case: Submit Assignments
-* Actor: Teacher
-* Description: Use case begins when the teacher submits a zipped folder containing individual zipped folders of student submissions. If the submissions adhere to the naming conventions then they are tested and reports are generated
+ * Actor: Teacher
+ * Description: Use case begins when the teacher submits a zipped folder containing individual zipped folders of student submissions. If the submissions adhere to the naming conventions then they are tested and reports are generated.
 
 * Use Case: Validate Files
-* Actor: System
-* Description: 
+ * Actor: System
+ * Description: The system validates the submitted files, checking for correctness, completeness, and adherence to specifications. If the files are validated then they are tested, if not an error is shown.
 
 * Use Case: Iterate Through Files
-* Actor: System
-* Description: 
+ * Actor: System
+ * Description: The system opens the initial zipped folder and unzips and checks each student folder within, one at a time. 
 
 ### Target students
 The target students of this system, are those that are registered for the course Object-Oriented Programming I. 
