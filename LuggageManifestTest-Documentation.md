@@ -43,8 +43,11 @@ The below methods are used to test the naming conventions and functionality of t
 * boolean passed is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
 * Class<?> testClass is used to set the class type to LuggageManifest to indicate the LuggageManifest class is being tested.
 
+Note: The inherited attribute `int passedTestMarks` is decremented for each test that fails, thereby determining the mark to be awarded for the "Passes JUnit Tests" section. 
+
 A Feedback object is created at the end of each test, reflecting the appropriate feedback response and mark to be displayed from the test result.
 
+***
 
 * `@Before public void init()`: This method reinitializes the requisite variables before each test annotated with `@Test`
 ```
