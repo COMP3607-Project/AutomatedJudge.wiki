@@ -67,16 +67,16 @@ luggageManifest1 = new LuggageManifest();
 
 ***
 
-* `@Test public void testAddLuggage(Passenger p, Flight f)`: Asserts that the number of luggage possessed by the passenger is created and added to the slips attribute. The excess cost should also be accurately calculated and added to the `label` attribute of the LuggageSlip object. 
+* `@Test public void testAddLuggage()`: Asserts that the number of luggage possessed by the passenger is created and added to the slips attribute. The excess cost should also be accurately calculated and added to the `label` attribute of the LuggageSlip object. 
 An accurate String representation of the passenger object, number of LuggageSlips created and added along with the excess cost accrued should be outputted. 
 
 ***
 
-* `@Test public void testGetExcessLuggageCost(int numPieces, int numAllowedPieces)`: Asserts that an accurate calculation is made for the excess luggage cost, i.e. where the number of luggage a passenger has exceeds the number of allowed luggage by cabin class. This is calculated by number of excess luggage * 35.00.
+* `@Test public void testGetExcessLuggageCost()`: Asserts that an accurate calculation is made for the excess luggage cost, i.e. where the number of luggage a passenger has exceeds the number of allowed luggage by cabin class. This is calculated by number of excess luggage * 35.00.
 
 ***
 
-* `@Test public void testGetExcessLuggageCostByPassenger(String passportNumber)`: Asserts that an accurate String representation is returned, for a given passenger passport number, of the total cost of excess luggage on the flight's manifest.
+* `@Test public void testGetExcessLuggageCostByPassenger()`: Asserts that an accurate String representation is returned, for a given passenger passport number, of the total cost of excess luggage on the flight's manifest.
 
 ***
 
