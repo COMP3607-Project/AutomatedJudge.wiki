@@ -97,7 +97,7 @@ field = null;
 
 ***
 
-* `@Test public void testToString()`: Asserts that the returned String accurately represents the Flight object.
+* `@Test public void testToString()`: Asserts that the returned String accurately represents the LuggageSlip object.
 
 ***
 
