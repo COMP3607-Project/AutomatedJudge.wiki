@@ -96,6 +96,9 @@ _**Test Suite**_
 * [**ClassTestSuite**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/ClassTestSuite-Documentation)
 
 _**Test Cases**_ 
+* [**TestTemplate**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/TestTemplate-Documentation)
+
+
 * [**PassengerTest**](https://github.com/COMP3607-Project/AutomatedJudge/wiki/PassengerTest-Documentation)
    * init()
    * testPassportNumberField()
