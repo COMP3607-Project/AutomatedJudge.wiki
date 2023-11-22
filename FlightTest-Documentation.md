@@ -45,60 +45,69 @@ These methods are used to test method & attribute naming conventions and types, 
 
 ## Method-Level 
 **Methods**
-* `@Before public void init()`:
 
-***
-
-* `@Test public void testFlightNo()`: This method is used to test the use of proper naming convention and type (String) of the `flightNo` field in the student Flight class.  
-No change is made to the Automated Judge System or the student submission file. There is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
+The below methods are used to test the naming conventions and functionality of the student's submitted Flight class. 
+For each method there is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
    * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
    * `Class<?> testClass` is used to set the class type to Flight to indicate the Flight class is being tested.
 
-  A `Feedback` object is created reflecting the appropriate feedback response and mark to be displayed from the test result.
+A `Feedback` object is created at the end of each test, reflecting the appropriate feedback response and mark to be displayed from the test result.
+
+
+
+* `@Before public void init()`: This method reinitializes the requisite variables before each test annotated with `@Test`
+```
+mark = 0;
+response = "";
+declaredOnly = false;
+passed = false;
+field = null;
+testClass = Flight.class;
+flight1 = new Flight("POS123", "JFK", "POS", LocalDateTime.of(2023, 1, 23, 10, 00, 00));
+```
+***
+
+* `@Test public void testFlightNo()`: This method is used to test the use of proper naming convention and type (String) of the `flightNo` field in the student Flight class.  
 
 ***
 
 * `@Test public void testDestination()`: This method is used to test the use of proper naming convention and type (String) of the `destination` field in the student Flight class.  
-No change is made to the Automated Judge System or the student submission file. There is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
-   * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
-   * `Class<?> testClass` is used to set the class type to Flight to indicate the Flight class is being tested.
-
-  A `Feedback` object is created reflecting the appropriate feedback response and mark to be displayed from the test result.
 
 ***
 
 * `@Test public void testOrigin()`: This method is used to test the use of proper naming convention and type (String) of the `origin` field in the student Flightclass.  
-No change is made to the Automated Judge System or the student submission file. There is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
-   * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
-   * `Class<?> testClass` is used to set the class type to FLight to indicate the Flight class is being tested.
 
-  A `Feedback` object is created reflecting the appropriate feedback response and mark to be displayed from the test result.
 ***
 
 * `@Test public void testFlightDate()`: This method is used to test the use of proper naming convention and type (LocalDateTime) of the `flightDate` field in the student Flightclass.  
-No change is made to the Automated Judge System or the student submission file. There is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
-   * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
-   * `Class<?> testClass` is used to set the class type to Flight to indicate the Flight class is being tested.
-
-  A `Feedback` object is created reflecting the appropriate feedback response and mark to be displayed from the test result.
 
 ***
 
 * `@Test public void testManifest()`: This method is used to test the use of proper naming convention and type (LuggageManifest) of the `manifest` field in the student Flight class.  
-No change is made to the Automated Judge System or the student submission file. There is no returned object nor any accepted parameters, however, the use of inherited attributes from the parent class, TestTemplate is used to track its grading, i.e. 
-   * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
-   * `Class<?> testClass` is used to set the class type to Flight to indicate the Flight class is being tested.
 
-  A `Feedback` object is created reflecting the appropriate feedback response and mark to be displayed from the test result.
 
 ***
 
-* `@Test public void testConstructor()`:
-* `@Test public void testCheckInLuggage()`:
-* `@Test public void testPrintLuggageManifest()`: 
-* `@Test public void testGetAllowedLuggage()`:
-* `@Test public void testToString()`: 
+* `@Test public void testConstructor()`: Asserts that the flight object attributes are initialized correctly with the provided parameters and a new LuggageManifest object, `manifest` is created.
+
+***
+
+* `@Test public void testCheckInLuggage()`: Asserts that the submitted `checkInLuggage(Passenger p)` method correctly validates a passenger's flight number to be the same as the flight object being checked into. Only when they are equal, the passenger's luggage is added to the flight's manifest using the `addLuggage(...)` method of the LuggageManifest class. A String representation of the outcome should be accurately returned. 
+If the requisite flight numbers are not equal the String "Invalid flight" should be returned. 
+
+***
+
+* `@Test public void testPrintLuggageManifest()`: Asserts that the returned String is an accurate representation of the LuggageManifest attribute `manifest` in the flight object.
+
+***
+
+* `@Test public void testGetAllowedLuggage()`: Tests that the method created by the student is a class method, i.e. contains the `static` keyword. This method also asserts that the correct number of allowed luggage is returned based on a passenger's cabin class.
+
+***
+
+* `@Test public void testToString()`: Asserts that the returned String accurately represents the Flight object.
+
 
 ## Field-Level
 **Fields**
-* `private Flight flight1`:
+* `private Flight flight1`: An initialized Flight field used to test the accuracy of the Flight class functionality. 
