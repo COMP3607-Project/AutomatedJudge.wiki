@@ -47,10 +47,14 @@ For each method there is no returned object nor any accepted parameters, however
    * `boolean passed` is used to indicate whether a particular test condition is true and therefore the designated mark should be awarded.
    * `Class<?> testClass` is used to set the class type to LuggageSlip to indicate the LuggageSlip class is being tested.
 
+Note: The inherited attribute `int passedTestMarks` is decremented for each test that fails, thereby determining the mark to be awarded for the "Passes JUnit Tests" section. 
 A `Feedback` object is created at the end of each test, reflecting the appropriate feedback response and mark to be displayed from the test result.
 
+***
 
 * `public LuggageSlipTest()`: The LuggageSlipTest constructor create objects passenger of type Passenger, flight of type Flight and luggageSlip and luggageSlip1 of type LuggageSlip for use in the testing of the LuggageSlip class. 
+
+  The `Class<?> testClass` attribute is initialized to `LuggageSlip.class`, indicating that the class currently being tested is the LuggageSlip class. The `String className` attribute is initialized to "LuggageSlip", indicating to the created Feedback objects that the feedback belongs to the LuggageSlip class.
 
 ***
 
