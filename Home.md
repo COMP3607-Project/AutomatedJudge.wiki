@@ -21,6 +21,8 @@ This application will accept a zipped file, following the naming convention "Ass
 
 ### Major Requirements and Use Cases
 
+**Major Requirements**
+
 **Use Cases**
 ***
 * Use Case: Submit Assignments
