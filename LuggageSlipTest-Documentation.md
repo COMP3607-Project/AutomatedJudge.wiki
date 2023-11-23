@@ -101,7 +101,9 @@ field = null;
 
 ***
 
-* `private void checkSet(Object expectedValue, Object thisClass)`: 
+* `private void checkSet(Object expectedValue, Object thisClass)`: This method is a helper method which retrieves the current value stored in the field variable once it is not null. This is done by making the field accessible and calling the field.get() method on the class it needs the value from and storing it in an Object variable called value. 
+
+  If the value is null, this indicates that that the field being checked is not set to any value or does not exist. If the value is unequal to the expected value, this indicates the field being checked was not initialized with the value from the constructor. An appropriate response is added for each case.
 
 ## Field-Level
 
