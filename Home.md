@@ -37,6 +37,14 @@ This application will accept a zipped file, following the naming convention "Ass
  * Actor: System
  * Description: The system opens the initial zipped folder and unzips and checks each student folder within, one at a time. 
 ***
+* Use Case: Test Student Submissions
+* Actor: System
+* Description: The validated test files undergo systematic testing by the system, assessing their correctness, completeness and overall adherence to assignment specifications.
+***
+* Use Case: Generate Report
+* Actor: System
+* Description: The system generates comprehensive PDF reports summarizing the outcomes of the assignment evaluations. Each report includes scores, detailed feedback, and pertinent information regarding the correctness and completeness of the submissions.
+***
 ### Target students
 The target students of this system, are those that are registered for the course Object-Oriented Programming I. 
 
