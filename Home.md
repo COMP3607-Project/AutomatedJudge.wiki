@@ -25,6 +25,8 @@ This application will accept a zipped file, following the naming convention "Ass
 
 Input Data Handling: 
 
+*The system should accept zipped files containing zero or more student submissions, each represented as a zipped file.
+
 File Extraction:
 
 * The system should reliably extract files from zipped folders, maintaining the original hierarchical structure of student submissions during the extraction process.
