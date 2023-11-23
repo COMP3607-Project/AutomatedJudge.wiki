@@ -25,7 +25,7 @@ This application will accept a zipped file, following the naming convention "Ass
 
 Input Data Handling: 
 
-* The system should accept zipped files containing zero or more student submissions, each represented as a zipped file.
+* The system should accept a zipped file containing zero or more student submissions, each represented as a zipped file.
 
 File Extraction:
 
@@ -38,10 +38,11 @@ Submission Files Testing:
 * The testing process should assess critical Java components, including class signatures, state, access modifiers, constructors, methods, relationships, and optional abstractions in alignment with the assignment requirements.
 
 Feedback Generation: 
+
 * The system should generate feedback in PDF format, providing a thorough breakdown of tests passed or failed, marks for each and helpful responses.
 * Each generated feedback PDF file should be customized to include essential information like student ID, name, filename, and assignment number for proper identification and review.
 * The system should automatically place generated PDF feedback files in the respective submission folders, facilitating convenient access alongside the assignments.
-* 
+
 
 **Use Cases**
 ***
