@@ -110,7 +110,7 @@ _**AutoGrading**_
 Open/Closed Principle (OCP): The Template Method design pattern adheres to the Open/Closed principle since concrete methods in the TestTemplate class are open for extension in it's subclasses but cannot be modified. Therefore, any subclass that extends the TestTemplate method can use the concrete method's behaviour and further extend it within it's own class.
 
 ### Class Diagram
-https://github.com/COMP3607-Project/AutomatedJudge/blob/main/Automated%20Judge%20System.drawio.png
+![](https://github.com/COMP3607-Project/AutomatedJudge/blob/main/Automated%20Judge%20System.drawio.png)
 
 ## Implementation
 
